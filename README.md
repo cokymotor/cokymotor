@@ -1,104 +1,63 @@
 <div align="center">
 
-# COKYMOTOR
+# COKY MOTOR
 
-### Taller especializado en diagnóstico electrónico y programación automotriz
+### Diagnóstico electrónico, programación automotriz y mantenimiento premium multimarca
+
+**Cumbayá · Tumbaco — Ecuador**
 
 [![Web](https://img.shields.io/badge/Sitio_Web-cokymotor.com-1A1A1A?style=for-the-badge&logo=googlechrome&logoColor=FF6B00)](https://cokymotor.com)
-[![Email](https://img.shields.io/badge/Contacto-cokymotors@gmail.com-1A1A1A?style=for-the-badge&logo=gmail&logoColor=FF6B00)](mailto:cokymotors@gmail.com)
-[![Sector](https://img.shields.io/badge/Sector-Automotriz-1A1A1A?style=for-the-badge&logo=tesla&logoColor=FF6B00)](https://cokymotor.com)
 
 </div>
 
 ---
 
-## Sobre Cokymotor
+## Qué hacemos
 
-Somos un taller mecánico con especialización en **diagnóstico electrónico avanzado** y **programación de centralitas (ECU)**. Combinamos experiencia técnica con herramientas modernas de diagnóstico para resolver lo que otros talleres no pueden.
+Taller especializado en **diagnóstico electrónico avanzado**, **ECU**, **llaves e inmovilizadores** y **mantenimiento preventivo y correctivo** de vehículos de alta gama. Cada servicio se entrega con un **certificado técnico verificable** y garantía escrita de 6 meses.
 
-**Nuestros servicios principales:**
 - Diagnóstico electrónico multimarca
 - Programación y codificación de ECU
-- Programación de llaves e inmovilizadores
-- Reparación mecánica general
-- Mantenimiento preventivo
+- Smart Keys, inmovilizadores y sistemas keyless
+- Mantenimiento preventivo y correctivo
+- Vehículos eléctricos e híbridos
 
 ---
 
-## Habilidades de Marketing Aplicadas al Sector Automotriz
+## Ecosistema digital
 
-Este perfil reúne metodologías y plantillas que aplicamos para hacer crecer un taller mecánico moderno. Cada repositorio es una guía práctica basada en lo que funciona en el sector.
+Herramientas propias que usamos en el día a día del taller.
 
-<table>
-<tr>
-<td width="50%">
-
-### SEO Local y Google Business
-[![SEO Local](https://img.shields.io/badge/Repositorio-seo--local--taller-FF6B00?style=for-the-badge&logo=googlemaps&logoColor=white)](https://github.com/cokymotor/seo-local-taller)
-
-Cómo posicionar un taller en Google Maps, optimizar la ficha de Google Business Profile y dominar las búsquedas locales tipo *"taller cerca de mí"*.
-
-</td>
-<td width="50%">
-
-### Redes Sociales Automotrices
-[![Redes](https://img.shields.io/badge/Repositorio-redes--sociales--automotriz-FF6B00?style=for-the-badge&logo=instagram&logoColor=white)](https://github.com/cokymotor/redes-sociales-automotriz)
-
-Estrategia de contenido para Instagram, TikTok y Facebook orientada a talleres: reels de antes/después, calendarios editoriales y hashtags del sector.
-
-</td>
-</tr>
-<tr>
-<td width="50%">
-
-### Email Marketing y CRM
-[![Email](https://img.shields.io/badge/Repositorio-email--marketing--taller-FF6B00?style=for-the-badge&logo=maildotru&logoColor=white)](https://github.com/cokymotor/email-marketing-taller)
-
-Sistemas de recordatorio de mantenimiento, campañas estacionales (revisión pre-vacaciones, ITV) y fidelización de clientes recurrentes.
-
-</td>
-<td width="50%">
-
-### Anuncios Pagados
-[![Ads](https://img.shields.io/badge/Repositorio-anuncios--pagados--automotriz-FF6B00?style=for-the-badge&logo=googleads&logoColor=white)](https://github.com/cokymotor/anuncios-pagados-automotriz)
-
-Google Ads y Meta Ads para captar clientes locales: segmentación geográfica, palabras clave del sector y plantillas de anuncios probados.
-
-</td>
-</tr>
-</table>
+| Herramienta | Qué hace |
+|---|---|
+| **Sitio web** · [cokymotor.com](https://cokymotor.com) | Servicios, sedes, garantía y agenda por WhatsApp |
+| **Portal de certificados técnicos** | Checklist de 23 puntos, firma del técnico, huella SHA-256, QR de verificación pública, próximo mantenimiento y estadísticas |
+| **CK·IMMO** | Base de conocimiento de inmovilizadores y llaves: casos, procedimientos paso a paso, analizador de volcados EEPROM, buscador global y modo curso |
+| **Asistente de WhatsApp** | Atención 24/7 con IA: agenda citas por sede, recibe fotos y precotiza, envía el certificado, pide la reseña y avisa al taller |
 
 ---
 
-## Stack y Herramientas
+## Stack
 
-![Google Business](https://img.shields.io/badge/Google_Business-4285F4?style=flat-square&logo=google&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/Cloudflare_Workers_·_Pages_·_D1-F38020?style=flat-square&logo=cloudflare&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude_API-D97757?style=flat-square&logo=anthropic&logoColor=white)
+![WhatsApp](https://img.shields.io/badge/WhatsApp_Cloud_API-25D366?style=flat-square&logo=whatsapp&logoColor=white)
+![HubSpot](https://img.shields.io/badge/HubSpot_CRM-FF7A59?style=flat-square&logo=hubspot&logoColor=white)
 ![Google Ads](https://img.shields.io/badge/Google_Ads-4285F4?style=flat-square&logo=googleads&logoColor=white)
-![Meta Ads](https://img.shields.io/badge/Meta_Ads-1877F2?style=flat-square&logo=meta&logoColor=white)
-![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white)
-![TikTok](https://img.shields.io/badge/TikTok-000000?style=flat-square&logo=tiktok&logoColor=white)
-![Mailchimp](https://img.shields.io/badge/Mailchimp-FFE01B?style=flat-square&logo=mailchimp&logoColor=black)
-![WhatsApp Business](https://img.shields.io/badge/WhatsApp_Business-25D366?style=flat-square&logo=whatsapp&logoColor=white)
+![Meta](https://img.shields.io/badge/Meta-1877F2?style=flat-square&logo=meta&logoColor=white)
 
 ---
 
-## Filosofía de Marketing para Talleres
+## Cómo trabajamos
 
-> *"Un taller no compite por clientes en internet, compite por confianza local. Cada reseña, cada foto del antes/después, cada recordatorio enviado a tiempo, construye esa confianza."*
-
-Por eso priorizamos:
-
-1. **Cercanía** sobre alcance — vale más un cliente del barrio que mil seguidores lejanos
-2. **Educación técnica** sobre venta agresiva — explicar lo que se hace genera autoridad
-3. **Recurrencia** sobre captación única — un cliente fiel vale 10 clientes nuevos
-4. **Pruebas visuales** sobre promesas — el antes/después convence más que cualquier eslogan
+1. **Diagnóstico antes que reemplazo**: medimos, documentamos y explicamos.
+2. **Todo queda por escrito**: certificado digital verificable y garantía de 6 meses.
+3. **Seguimiento**: recordamos el próximo preventivo y preguntamos cómo le fue.
 
 ---
 
 <div align="center">
 
-### ¿Necesitas diagnóstico o programación?
-
-**[Visita cokymotor.com](https://cokymotor.com)** · **[Escríbenos](mailto:cokymotors@gmail.com)**
+**[Agenda en cokymotor.com](https://cokymotor.com)**
 
 </div>
