@@ -6,7 +6,7 @@
 
 **Cumbayá · Tumbaco — Ecuador**
 
-[![Web](https://img.shields.io/badge/Sitio_Web-cokymotor.com-1A1A1A?style=for-the-badge&logo=googlechrome&logoColor=FF6B00)](https://cokymotor.com)
+[![Web](https://img.shields.io/badge/Sitio_Web-www.cokymotor.com-1A1A1A?style=for-the-badge&logo=googlechrome&logoColor=FF6B00)](https://www.cokymotor.com)
 
 </div>
 
@@ -30,7 +30,7 @@ Herramientas propias que usamos en el día a día del taller.
 
 | Herramienta | Qué hace |
 |---|---|
-| **Sitio web** · [cokymotor.com](https://cokymotor.com) | Servicios, sedes, garantía y agenda por WhatsApp |
+| **Sitio web** · [www.cokymotor.com](https://www.cokymotor.com) | Servicios, sedes, garantía y agenda por WhatsApp |
 | **Portal de certificados técnicos** | Checklist de 23 puntos, firma del técnico, huella SHA-256, QR de verificación pública, próximo mantenimiento y estadísticas |
 | **CK·IMMO** | Base de conocimiento de inmovilizadores y llaves: casos, procedimientos paso a paso, analizador de volcados EEPROM, buscador global y modo curso |
 | **Asistente de WhatsApp** | Atención 24/7 con IA: agenda citas por sede, recibe fotos y precotiza, envía el certificado, pide la reseña y avisa al taller |
@@ -58,6 +58,6 @@ Herramientas propias que usamos en el día a día del taller.
 
 <div align="center">
 
-**[Agenda en cokymotor.com](https://cokymotor.com)**
+**[Agenda en cokymotor.com](https://www.cokymotor.com)**
 
 </div>
