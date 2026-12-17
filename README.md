@@ -58,6 +58,6 @@ Herramientas propias que usamos en el día a día del taller.
 
 <div align="center">
 
-**[Agenda en cokymotor.com](https://www.cokymotor.com)**
+**[Agenda en www.cokymotor.com](https://www.cokymotor.com)**
 
 </div>
