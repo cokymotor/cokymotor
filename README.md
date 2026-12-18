@@ -2,7 +2,7 @@
 
 # COKY MOTOR
 
-### Diagnóstico electrónico, programación automotriz y mantenimiento premium multimarca
+### Mecánica general, mantenimiento y diagnóstico electrónico automotriz
 
 **Cumbayá · Tumbaco — Ecuador**
 
@@ -14,13 +14,14 @@
 
 ## Qué hacemos
 
-Taller especializado en **diagnóstico electrónico avanzado**, **ECU**, **llaves e inmovilizadores** y **mantenimiento preventivo y correctivo** de vehículos de alta gama. Cada servicio se entrega con un **certificado técnico verificable** y garantía escrita de 6 meses.
+Taller de ingeniería y mecánica automotriz con dos sedes: **Cumbayá** (De las Rieles y Calle de los Olivos) y **Tumbaco** (Av. Interoceánica km 14, El Arenal).
 
-- Diagnóstico electrónico multimarca
-- Programación y codificación de ECU
-- Smart Keys, inmovilizadores y sistemas keyless
-- Mantenimiento preventivo y correctivo
-- Vehículos eléctricos e híbridos
+- Mecánica general
+- Mantenimiento preventivo
+- Mantenimiento correctivo
+- Frenos y suspensión
+- Diagnóstico electrónico automotriz
+- Programación de llaves
 
 ---
 
@@ -30,10 +31,10 @@ Herramientas propias que usamos en el día a día del taller.
 
 | Herramienta | Qué hace |
 |---|---|
-| **Sitio web** · [www.cokymotor.com](https://www.cokymotor.com) | Servicios, sedes, garantía y agenda por WhatsApp |
-| **Portal de certificados técnicos** | Checklist de 23 puntos, firma del técnico, huella SHA-256, QR de verificación pública, próximo mantenimiento y estadísticas |
+| **Sitio web** · [www.cokymotor.com](https://www.cokymotor.com) | Servicios, sedes y agenda por WhatsApp |
+| **Portal de certificados técnicos** | Checklist de inspección de 5 sistemas, firma del técnico, huella SHA-256, QR de verificación pública, próximo mantenimiento y estadísticas |
 | **CK·IMMO** | Base de conocimiento de inmovilizadores y llaves: casos, procedimientos paso a paso, analizador de volcados EEPROM, buscador global y modo curso |
-| **Asistente de WhatsApp** | Atención 24/7 con IA: agenda citas por sede, recibe fotos y precotiza, envía el certificado, pide la reseña y avisa al taller |
+| **Asistente de WhatsApp** | Atención 24/7 con IA: agenda citas por sede, recibe fotos, envía el certificado, pide la reseña y avisa al taller |
 
 ---
 
@@ -51,7 +52,7 @@ Herramientas propias que usamos en el día a día del taller.
 ## Cómo trabajamos
 
 1. **Diagnóstico antes que reemplazo**: medimos, documentamos y explicamos.
-2. **Todo queda por escrito**: certificado digital verificable y garantía de 6 meses.
+2. **Todo queda por escrito**: certificado digital verificable de la inspección.
 3. **Seguimiento**: recordamos el próximo preventivo y preguntamos cómo le fue.
 
 ---
